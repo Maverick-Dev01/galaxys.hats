@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galaxy's Hats | Catálogo</title>
+  <meta name="description" content="Catálogo de gorras Galaxy's Hats. Ordena por WhatsApp con tu lista y enlaces a imágenes." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="img/logo.png" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top">
+        <img src="img/logo.png" alt="Galaxy's Hats" class="brand__logo" />
+        <div class="brand__text">
+          <div class="brand__name">Galaxy's Hats</div>
+          <div class="brand__tag">Catálogo de gorras con vibra espacial</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <button class="cartbtn" id="openCartBtn" aria-label="Abrir carrito">
+        <span class="cartbtn__icon">🛒</span>
+        <span class="cartbtn__text">Carrito</span>
+        <span class="cartbtn__badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1>Gorras que no parecen de este planeta.</h1>
+          <p>
+            Elige tus modelos, arma tu pedido y se genera el mensaje para WhatsApp con tu lista y enlaces a imágenes.
+            Humanidad 1, fricción 0.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#catalogo">Ver catálogo</a>
+            <a class="btn btn--ghost" href="#contacto">Contacto</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="pill">🌙 Estilo oscuro</div>
+            <div class="pill">📦 Entrega en ciudad</div>
+            <div class="pill">⚡ Pedido por WhatsApp</div>
+          </div>
+        </div>
+
+        <!-- <div class="hero__card">
+          <div class="hero__cardInner">
+            <div class="hero__cardTitle">Tip rápido</div>
+            <div class="hero__cardText">
+              Reemplaza las imágenes en <code>/img</code> por las tuyas manteniendo los nombres de archivo.
+              Si cambias nombres, actualiza <code>productos</code> en <code>app.js</code>.
+            </div>
+            <div class="hero__cardLine"></div>
+            <div class="hero__cardText small">
+              El mensaje de WhatsApp incluye el enlace directo a cada imagen.
+              WhatsApp no adjunta archivos desde un link, pero con el enlace queda perfecto para revisar.
+            </div>
+          </div>
+        </div> -->
+      </div>
+      <div class="hero__glow"></div>
+    </section>
+
+    <section id="catalogo" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <h2>Catálogo</h2>
+            <p class="muted">Busca, filtra, abre detalles y agrega al carrito. Luego manda el pedido por WhatsApp.</p>
+          </div>
+
+          <div class="filters">
+            <div class="field">
+              <label for="q">Buscar</label>
+              <input id="q" type="search" placeholder="Ej. snapback, trucker, negro..." autocomplete="off" />
+            </div>
+
+            <div class="field">
+              <label for="brand">Marca</label>
+              <select id="brand">
+                <option value="">Todas</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="sort">Orden</label>
+              <select id="sort">
+                <option value="featured">Recomendados</option>
+                <option value="priceAsc">Precio: menor a mayor</option>
+                <option value="priceDesc">Precio: mayor a menor</option>
+                <option value="stockDesc">Stock: más a menos</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div id="grid" class="grid" aria-live="polite"></div>
+
+        <div class="tiny muted" style="margin-top:14px">
+          Nota: el stock aquí es informativo. Si vendes por DM, la realidad siempre va a ganar.
+        </div>
+      </div>
+    </section>
+
+    <section id="como-pedir" class="section section--alt">
+      <div class="wrap twoCols">
+        <div>
+          <h2>Cómo pedir</h2>
+          <ol class="steps">
+            <li>Agrega gorras al carrito (elige cantidad).</li>
+            <li>Revisa el resumen: total, notas y entrega.</li>
+            <li>Presiona <b>“Pedir por WhatsApp”</b> y se abre el chat con el mensaje listo.</li>
+          </ol>
+          <p class="muted">
+            Puedes editar el mensaje antes de enviarlo (nombre, dirección, color, talla, etc.).
+          </p>
+        </div>
+
+        <div class="callout">
+          <div class="callout__title">Entrega</div>
+          <p class="callout__text">
+            Entrega <b>solo en la ciudad</b> (o punto medio). Si quieres envíos comunicate con el vendedor.
+          </p>
+          <!-- <div class="callout__line"></div> -->
+          <!-- <div class="callout__title">Personalización</div>
+          <p class="callout__text">
+            El número de WhatsApp, correo y ciudad están en <code>app.js</code> (arriba del archivo).
+          </p>
+        </div> -->
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="wrap contact">
+        <div>
+          <h2>Contacto</h2>
+          <p class="muted">¿Dudas? ¿Tallas? ¿Colores? Los humanos a veces necesitan hablar.</p>
+
+          <div class="contact__cards">
+            <div class="contactCard">
+              <div class="contactCard__k">WhatsApp</div>
+              <a class="contactCard__v" id="waLink" target="_blank" rel="noreferrer">Abrir chat</a>
+              <div class="contactCard__s" id="waNumber">(configurar en app.js)</div>
+            </div>
+
+            <div class="contactCard">
+              <div class="contactCard__k">Correo</div>
+              <a class="contactCard__v" id="mailLink">correo@ejemplo.com</a>
+              <div class="contactCard__s">Para pedidos especiales o mayoreo</div>
+            </div>
+
+            <div class="contactCard">
+              <div class="contactCard__k">Entrega</div>
+              <div class="contactCard__v" id="cityText">Ciudad (configurar)</div>
+              <div class="contactCard__s">Entrega en ciudad / punto de encuentro</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footerNote">
+          <div class="footerNote__title">Horario sugerido</div>
+          <div class="footerNote__text">Lun a Sáb · 10:00 a 19:00</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div>© <span id="year"></span> Galaxy's Hats</div>
+      <div class="muted">Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" id="drawerBackdrop"></div>
+    <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Carrito">
+      <div class="drawer__head">
+        <div>
+          <div class="drawer__title">Tu carrito</div>
+          <div class="drawer__subtitle muted" id="drawerSubtitle">0 artículos</div>
+        </div>
+        <button class="iconbtn" id="closeCartBtn" aria-label="Cerrar carrito">✕</button>
+      </div>
+
+      <div class="drawer__body" id="cartItems"></div>
+
+      <div class="drawer__foot">
+        <div class="totals">
+          <div class="totals__row"><span>Subtotal</span><span id="subtotal">$0</span></div>
+          <div class="totals__row"><span>Entrega</span><span id="delivery">A coordinar</span></div>
+          <div class="totals__row totals__row--big"><span>Total</span><span id="total">$0</span></div>
+        </div>
+
+        <div class="field" style="margin-top:12px">
+          <label for="note">Nota (opcional)</label>
+          <textarea id="note" rows="3" placeholder="Color, talla, punto de entrega, etc."></textarea>
+        </div>
+
+        <div class="drawer__cta">
+          <button class="btn btn--ghost" id="clearCartBtn">Vaciar</button>
+          <a class="btn btn--primary" id="sendWhatsAppBtn" target="_blank" rel="noreferrer">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tiny muted" style="margin-top:10px">
+          Los enlaces a imágenes usan la URL actual del sitio.
+          Si lo abres como archivo local, también funciona, pero los links no serán bonitos.
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Detalle del producto">
+      <button class="iconbtn modal__close" id="modalClose" aria-label="Cerrar">✕</button>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
